@@ -1,17 +1,5 @@
-This project helps you track how many times you hit the snooze button each morning. You can record each snooze event, analyze your data, and see helpful graphs to better understand your sleep habits.
+# Multi-Task Predict-then-Optimize
 
-How it Works
-Every time you hit snooze, you run the snooze_logger.py script.
+### Introduction
+The predict-then-optimize framework arises in a wide variety of applications where the unknown cost coefficients of an optimization problem are first predicted based on contextual features and then used to solve the problem. In this work, I extend the predict-then-optimize framework to a multi-task setting: contextual features must be used to predict cost coefficients of multiple optimization problems simultaneously. I propose a set of methods for this setting that enable information sharing between tasks for improved learning, particularly in the small-data regime. Our experiments demonstrate that multi-task predict-then-optimize methods provide good tradeoffs in performance among different tasks, particularly with less training data and more tasks. 
 
-The script adds the current time and date to a file called snooze_log.csv.
-
-You can run the snooze_analyzer.py script to see how many times you hit snooze each day, get some simple statistics, and view charts showing your snooze patterns.
-
-The analyzer can also help you spot the days where you snoozed the least.
-
-Files Included
-snooze_logger.py: Use this script to log each snooze event.
-
-snooze_log.csv: This file stores your snooze data as timestamps.
-
-snooze_analyzer.py: Use this script to analyze your data and make charts.
